@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Guía CSS</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <a href="index.html">Inicio</a>
+        <a href="paradigma.html">Paradigma</a>
+        <a href="css-guide.html">Guía CSS</a>
+        <a href="etiquetas.html">Etiquetas</a>
+        <a href="formulario.html">Formulario</a>
+    </nav>
+    <div class="container">
+        <h2>Implementación de Hojas de Estilo (CSS)</h2>
+        <p style="text-align: justify;">La implementación de CSS (Cascading Style Sheets) en un documento HTML es el
+            proceso fundamental que permite separar la estructura de la información de su presentación visual. Existen
+            tres métodos principales para lograr esta integración, cada uno con un propósito específico dependiendo del
+            alcance y la organización del proyecto.</p>
+
+        <ol>
+            <li>
+                <strong>Hojas de Estilo Externas</strong>
+                <p style="text-align: justify;">Es el método más eficiente y profesional para el desarrollo web a gran
+                    escala. Consiste en crear un archivo independiente con extensión .css que contiene todas las reglas
+                    de estilo. Para vincularlo al documento HTML, se utiliza la etiqueta <code>&lt;link&gt;</code>
+                    dentro de la sección <code>&lt;head&gt;</code>. Esta técnica favorece la reutilización de código, ya
+                    que un solo archivo CSS puede controlar la apariencia de cientos de páginas simultáneamente, además
+                    de mejorar la velocidad de carga gracias al almacenamiento en caché del navegador.</p>
+            </li>
+            <li>
+                <strong>Hojas de Estilo Internas (Incrustadas)</strong>
+                <p style="text-align: justify;">Este enfoque se utiliza cuando una página específica requiere un diseño
+                    único que no se repite en otros apartados del sitio. Las reglas se escriben directamente dentro del
+                    archivo HTML, encerradas entre las etiquetas <code>&lt;style&gt;</code>, que generalmente se ubican
+                    dentro del <code>&lt;head&gt;</code>. Aunque es útil para proyectos pequeños o pruebas rápidas, su
+                    principal desventaja es que aumenta el tamaño del archivo HTML y dificulta el mantenimiento si el
+                    sitio web crece en complejidad.</p>
+            </li>
+            <li>
+                <strong>Estilos en Línea (Inline)</strong>
+                <p style="text-align: justify;">La aplicación en línea se realiza directamente sobre un elemento
+                    específico utilizando el atributo <code>style</code> dentro de la etiqueta de apertura (por ejemplo,
+                    <code>&lt;p style="color: blue;"&gt;</code>). Este método tiene la jerarquía de especificidad más
+                    alta, lo que significa que anulará cualquier otra regla externa o interna. Sin embargo, su uso se
+                    considera una mala práctica en el desarrollo moderno, ya que mezcla el contenido con el diseño,
+                    haciendo que el código sea difícil de leer, actualizar y depurar.
+                </p>
+            </li>
+        </ol>
+
+        <div class="nav-buttons">
+            <a href="paradigma.html" class="btn-nav">&#8592; Anterior</a>
+            <a href="etiquetas.html" class="btn-nav">Siguiente &#8594;</a>
+        </div>
+    </div>
+</body>
+
+</html>
